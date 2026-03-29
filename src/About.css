@@ -1,0 +1,110 @@
+/* Carousel Image */
+.video-section{
+  position: relative;
+  width: 100%;
+  height: 90vh;
+  overflow: hidden;
+ 
+
+}
+body{
+  padding-top: 10px;
+  
+}
+
+.about-video{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.video-caption{
+  position: absolute;
+  bottom: 40px;
+  right: 40px;
+  transform: translateY(-50%);
+  color: rgb(79, 82, 83);
+  text-align:right;
+  padding: 10px;
+  max-width: 400px;
+}
+.custom-caption{
+  /* background: rgba(40, 37, 37, 0.5); */
+  padding: 0%;
+  border-radius: 8px;
+  width: 800px;
+  margin: auto;
+}
+/* Service title */
+.service-title{
+  font-weight:bold;
+}
+
+/* Service card design */
+.service-card{
+  padding:30px;
+  border-radius:10px;
+  color:white;
+  text-align:center;
+  height:100%;
+  transition:0.3s;
+}
+
+.service-card:hover{
+  transform:scale(1.05);
+}
+
+/* Card colors */
+.card1{
+   background:#822299; 
+}
+
+.card2{
+  background:#9C4DCC;   /* lighter violet */
+}
+
+.card3{
+  background:#5A189A;   /* dark violet */
+}
+
+.card4{
+  background:#C77DFF;   /* soft violet */
+}
+.step-card{
+  background:white;
+  padding:25px;
+  border-radius:10px;
+  box-shadow:0 4px 10px rgba(0,0,0,0.1);
+  transition:0.3s;
+  height:100%;
+}
+
+.step-card:hover{
+  transform:translateY(-8px);
+}
+
+.step-number{
+  width:50px;
+  height:50px;
+  line-height:50px;
+  margin:auto;
+  border-radius:50%;
+  background:rgb(131, 34, 153);
+  color:white;
+  font-weight:bold;
+  font-size:20px;
+  margin-bottom:15px;
+}
+@media (max-width: 768px){
+  .video-section{
+    height: 40vh;
+  }
+
+  .video-caption h3{
+    font-size: 18px;
+  }
+
+  .video-caption p{
+    font-size: 14px;
+  }
+}
